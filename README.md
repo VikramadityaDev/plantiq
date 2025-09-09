@@ -10,7 +10,7 @@ Users can upload a leaf image, and the app analyzes it with a trained ML model h
 - Real-time disease detection with confidence percentage
 - Suggested treatments for detected diseases
 - Clean UI
-- API integration with backend (FastAPI/Django/Flask or Node.js)
+- API integration with backend (FastAPI/Flask)
 
 ---
 
